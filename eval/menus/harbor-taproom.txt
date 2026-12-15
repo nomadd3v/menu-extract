@@ -1,0 +1,22 @@
+HARBOR TAPROOM -- fictional sample menu
+
+SHARE PLATES
+Pretzel Bites with beer cheese   8
+Wings (8 pc) - buffalo, BBQ or dry rub   12
+Loaded Nachos   13.5
+Fried Pickles   7
+
+HANDHELDS
+Harbor Burger   14
+Fish Sandwich   13
+Black Bean Burger   12.5
+
+ON TAP (16 oz)
+Pale Ale   6
+Lager   5.5
+Seasonal Stout   7
+House Cider   6.5
+
+COCKTAILS
+Old Fashioned   11
+Dark and Stormy   10

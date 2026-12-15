@@ -1,0 +1,82 @@
+{
+  "fictional-diner": {
+    "input": "../fixtures/fictional-diner.html",
+    "items": [
+      { "name": "Two Egg Plate", "prices": [8.5] },
+      { "name": "Pancake Stack", "prices": [9.25] },
+      { "name": "The Classic", "prices": [11] },
+      { "name": "Veggie Burger", "prices": [10.5] },
+      { "name": "Drip Coffee", "prices": [2.75] },
+      { "name": "House Lager", "prices": [5] }
+    ]
+  },
+  "imaginary-pizza-planet": {
+    "input": "../fixtures/imaginary-pizza-planet.mhtml",
+    "items": [
+      { "name": "Margherita Moon", "prices": [13, 17] },
+      { "name": "Comet Pepperoni", "prices": [14.5] },
+      { "name": "Garlic Knots", "prices": [5] }
+    ]
+  },
+  "nowhere-noodle-bar": {
+    "input": "../fixtures/nowhere-noodle-bar.txt",
+    "items": [
+      { "name": "Paper Dumplings", "prices": [6.5] },
+      { "name": "Cucumber Salad", "prices": [4] },
+      { "name": "Brothy Noodles", "prices": [11, 12] },
+      { "name": "Dry Noodle Bowl", "prices": [10.5] },
+      { "name": "Iced Tea", "prices": [2, 3] },
+      { "name": "Plum Soda", "prices": [3.25] }
+    ]
+  },
+  "sunrise-taqueria": {
+    "input": "menus/sunrise-taqueria.txt",
+    "items": [
+      { "name": "Carne Asada Taco", "prices": [3.75] },
+      { "name": "Al Pastor Taco", "prices": [3.5] },
+      { "name": "Baja Fish Taco", "prices": [4.25] },
+      { "name": "Mushroom Taco", "prices": [3.25] },
+      { "name": "Burrito Grande", "prices": [11.5] },
+      { "name": "Taco Plate", "prices": [12] },
+      { "name": "Quesadilla", "prices": [9] },
+      { "name": "Shrimp Cocktail", "prices": [0] },
+      { "name": "Horchata", "prices": [3.5] },
+      { "name": "Jarritos", "prices": [2.75] },
+      { "name": "Draft Beer", "prices": [5.5] }
+    ]
+  },
+  "corner-cafe": {
+    "input": "menus/corner-cafe.txt",
+    "items": [
+      { "name": "Espresso", "prices": [3] },
+      { "name": "Latte", "prices": [4.5, 5.25] },
+      { "name": "Cold Brew", "prices": [4.75] },
+      { "name": "Chai Latte", "prices": [4.95] },
+      { "name": "Butter Croissant", "prices": [3.75] },
+      { "name": "Blueberry Muffin", "prices": [3.5] },
+      { "name": "Almond Danish", "prices": [4.25] },
+      { "name": "Turkey Club Sandwich", "prices": [11.95] },
+      { "name": "Caprese Panini", "prices": [10.95] },
+      { "name": "Soup of the Day", "prices": [4.5, 6.5] },
+      { "name": "Garden Salad", "prices": [8.75] }
+    ]
+  },
+  "harbor-taproom": {
+    "input": "menus/harbor-taproom.txt",
+    "items": [
+      { "name": "Pretzel Bites", "prices": [8] },
+      { "name": "Wings", "prices": [12] },
+      { "name": "Loaded Nachos", "prices": [13.5] },
+      { "name": "Fried Pickles", "prices": [7] },
+      { "name": "Harbor Burger", "prices": [14] },
+      { "name": "Fish Sandwich", "prices": [13] },
+      { "name": "Black Bean Burger", "prices": [12.5] },
+      { "name": "Pale Ale", "prices": [6] },
+      { "name": "Lager", "prices": [5.5] },
+      { "name": "Seasonal Stout", "prices": [7] },
+      { "name": "House Cider", "prices": [6.5] },
+      { "name": "Old Fashioned", "prices": [11] },
+      { "name": "Dark and Stormy", "prices": [10] }
+    ]
+  }
+}
