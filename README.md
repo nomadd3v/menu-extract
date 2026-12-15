@@ -66,6 +66,18 @@ npx tsx examples/custom-client.ts   # a hand-written LlmClient, plus error handl
 
 [`examples/fictional-diner.menu.json`](examples/fictional-diner.menu.json) is the CLI's output for the fictional diner fixture.
 
+## Evaluation
+
+[`eval/`](eval) holds a hand-written answer key for six fictional menus (50 items: the three fixtures plus a taqueria, a cafe and a taproom, with size variants, add-ons, a market-price item and a "sold out" item) and a runner that calls the real model. Result with the default model (`claude-haiku-4-5`), three runs per menu, 150 item checks in total:
+
+| measure                                             | result |
+| --------------------------------------------------- | ------ |
+| recall (answer-key items found)                     | 100%   |
+| precision (extracted items that are in the key)     | 100%   |
+| price accuracy (found items with an accepted price) | 100%   |
+
+Read this for what it is: a small, clean, text-based set written by the author, so it shows the prompt and validator handle the common layouts (columns of dots, size and add-on notes, bar-only items), not that scans, photos or crowded designer PDFs extract that well. Names match loosely (one may contain the other) and an item with several sizes passes if its price equals any listed size. Re-run it yourself (a few cents): `ANTHROPIC_API_KEY=... npx tsx eval/run.ts 3`. The scoring is unit tested offline.
+
 ## How it works
 
 ```text
@@ -167,6 +179,10 @@ try {
   } else throw err;
 }
 ```
+
+## Scope
+
+The prompt and the validator in [`src/parse.ts`](src/parse.ts) are tuned for restaurant menus (categories, food / beverage / bar kinds, dine-in / delivery price variants). The pipeline around them (format detection, extraction, the `LlmClient` seam, warnings) is generic, but reusing it for another kind of price list means rewriting the prompt and the schema.
 
 ## Using another LLM
 

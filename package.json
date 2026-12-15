@@ -55,7 +55,8 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "examples": "tsx examples/basic.ts && tsx examples/custom-client.ts",
-    "cli": "tsx src/cli.ts"
+    "cli": "tsx src/cli.ts",
+    "eval": "tsx eval/run.ts"
   },
   "dependencies": {
     "jszip": "^3.10.1",
