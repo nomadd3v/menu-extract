@@ -219,11 +219,11 @@ The core needs only `zod` and `jszip`. Two optional peer dependencies add binary
 
 Read these before relying on the output.
 
-- **Accuracy on real menus is unproven.** No test calls a real model, and nothing in this repository measures how well the prompt does on real menus. The tests prove the plumbing and the validation, not the LLM's reading. Always review the output and the warnings.
-- **The real-LLM path is mocked in tests.** `AnthropicClient` is tested against a fake `fetch` (request shape, key handling, errors, stop reasons), never against the live API.
+- **Accuracy on real-world scans and photos is unproven.** The eval covers six fictional text menus (see Evaluation above); it does not cover scans, photos or live menus. `npm test` proves the plumbing and the validation, not the LLM's reading. Always review the output and the warnings.
+- **The real-LLM path is mocked in `npm test`.** `AnthropicClient` is tested against a fake `fetch` (request shape, key handling, errors, stop reasons), never against the live API.
 - **No chunking.** Text is cut at 40,000 characters (configurable, always warned), so a very long menu loses its tail. Scanned PDFs are capped at 30 rendered pages at 150 dpi.
 - **PDF tests use small generated PDFs** (single- and multi-page, text and text-less). Complex layouts, multi-column menus and encrypted files are untested. Image tests cover sizing and orientation, not legibility.
-- **HTML is stripped with regular expressions, not parsed with a DOM.** Menus rendered by JavaScript, or shown only as images on a live page, are not followed. URL input is one plain GET: no auth, no crawling.
+- **HTML is stripped with regular expressions, not parsed with a DOM.** Menus rendered by JavaScript, or shown only as images on a live page, are not followed. URL input is one plain GET: no auth, no crawling. `extractFromUrl` does a plain fetch with no private-address guard, so a server that embeds it and accepts user-supplied URLs needs its own SSRF guard.
 - **Modifiers are the model's call.** The validator checks their structure (min/max, references, duplicates), not whether they are right.
 - **Currency is not modelled;** prices are plain numbers. `restaurantType` and `kind` are coarse labels.
 - **`menuToCsv` is a convenience export** (category, name, kind, price, description, modifierGroup). It targets no particular system; map the JSON to your own.
